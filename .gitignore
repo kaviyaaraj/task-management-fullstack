@@ -1,0 +1,23 @@
+
+# Spring Boot backend
+fullstack/target/
+fullstack/.idea/
+fullstack/*.iml
+
+# React frontend
+taskmanagement-frontend/node_modules/
+taskmanagement-frontend/dist/
+taskmanagement-frontend/.vite/
+
+# Environment and secret files
+.env
+.env.*
+!.env.example
+**/application-local.yml
+**/application-local.yaml
+
+# IDE and OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
